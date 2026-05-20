@@ -3,3 +3,10 @@ pandas
 matplotlib
 seaborn
 simpleai
+pygad
+scikit-learn
+plotly
+kaleido
+datasets
+nltk
+scikit-plot
